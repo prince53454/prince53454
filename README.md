@@ -2,35 +2,50 @@
 
 <img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,15:001a00,40:003300,70:006600,100:00ff41&height=230&section=header&text=prince53454&fontSize=90&fontColor=00ff41&animation=fadeIn&fontAlignY=42&desc=SYSTEM+ONLINE+%E2%80%94+WELCOME+TO+THE+MATRIX&descAlignY=70&descSize=22&descColor=00ff41" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,10:001a00,30:003300,60:006600,100:00ff41&height=260&section=header&text=prince53454&fontSize=100&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=SYSTEM+ONLINE+%E2%80%94+WELCOME+TO+THE+MATRIX&descAlignY=68&descSize=24&descColor=00ff41" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=600&color=00FF41&center=true&vCenter=true&width=820&lines=%3E+INITIALIZING+MATRIX...;%3E+LOADING+USER+PROFILE...;%3E+Full-stack+developer+loaded;%3E+Building+NOVAMART+e-commerce;%3E+React+%7C+Express+%7C+MongoDB;%3E+There+is+no+spoon...)](https://github.com/prince53454)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=500&color=00FF41&center=true&vCenter=true&width=900&lines=%3E+BOOTING+MATRIX+SYSTEM...;%3E+LOADING+USER+PROFILE...;%3E+DECRYPTING+DATA+STREAMS...;%3E+Full-stack+developer+loaded;%3E+Building+NOVAMART+e-commerce;%3E+React+%7C+Express+%7C+MongoDB;%3E+There+is+no+spoon...;%3E+YOU+ARE+NOW+IN+THE+MATRIX)](https://github.com/prince53454)
 
 </div>
 
 ```text
-███████╗██╗   ██╗███████╗████████╗███████╗███╗   ███╗
-██╔════╝╚██╗ ██╔╝██╔════╝╚══██╔══╝██╔════╝████╗ ████║
-█████╗   ╚████╔╝ ███████╗   ██║   █████╗  ██╔████╔██║
-██╔══╝    ╚██╔╝  ╚════██║   ██║   ██╔══╝  ██║╚██╔╝██║
-███████╗   ██║   ███████║   ██║   ███████╗██║ ╚═╝ ██║
-╚══════╝   ╚═╝   ╚══════╝   ╚═╝   ╚══════╝╚═╝     ╚═╝
+███╗   ███╗  █████╗  ████████╗  ██████╗  ██╗  ██╗
+████╗ ████║ ██╔══██╗ ╚══██╔══╝ ██╔═══██╗ ╚██╗██╔╝
+██╔████╔██║ ███████║    ██║    ██║   ██║  ╚███╔╝
+██║╚██╔╝██║ ██╔══██║    ██║    ██║   ██║  ██╔██╗
+██║ ╚═╝ ██║ ██║  ██║    ██║    ╚██████╔╝ ██╔╝ ██╗
+╚═╝     ╚═╝ ╚═╝  ╚═╝    ╚═╝     ╚═════╝  ╚═╝  ╚═╝
 ```
 
 ```text
-┌──────────────────────────────────────────────────────────────────────┐
-│  prince53454@matrix:~$ cat /etc/matrix.conf                          │
-│                                                                      │
-│  > USER ............ prince53454                                     │
-│  > ROLE ............ Full-stack developer                            │
-│  > STACK ........... JavaScript, React, Express, MongoDB, Tailwind    │
-│  > PROJECT ......... NOVAMART (multi-category e-commerce)            │
-│  > LIVE ............ https://novamart-ui3n.onrender.com              │
-│  > REPO ............ https://github.com/prince53454/novamart         │
-│  > STATUS .......... ONLINE                                          │
-│  > MESSAGE ......... "There is no spoon."                            │
-│  > BOOT ............ OK                                              │
-└──────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────┐
+│  prince53454@matrix:~$ cat /etc/matrix.conf                            │
+│                                                                        │
+│  > USER ............ prince53454                                       │
+│  > ROLE ............ Full-stack developer                              │
+│  > STACK ........... JavaScript, React, Express, MongoDB, Tailwind      │
+│  > PROJECT ......... NOVAMART (multi-category e-commerce)              │
+│  > LIVE ............ https://novamart-ui3n.onrender.com                │
+│  > REPO ............ https://github.com/prince53454/novamart           │
+│  > STATUS .......... ONLINE                                            │
+│  > MESSAGE ......... "There is no spoon."                              │
+│  > BOOT ............ OK                                                │
+│  > CONNECTION ...... ESTABLISHED                                       │
+└────────────────────────────────────────────────────────────────────────┘
+```
+
+```text
+┌────────────────────────────────────────────────────────────────────────┐
+│  prince53454@matrix:~$ ./boot.sh                                       │
+│                                                                        │
+│  [OK] Loading kernel modules...                                        │
+│  [OK] Mounting file systems...                                         │
+│  [OK] Starting network services...                                     │
+│  [OK] Syncing with GitHub...                                           │
+│  [OK] Rendering Matrix rain...                                         │
+│  [OK] System ready.                                                    │
+│  > Welcome to the Matrix.                                              │
+└────────────────────────────────────────────────────────────────────────┘
 ```
 
 ## 🟩 About me
@@ -88,6 +103,8 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 ![Matrix](https://img.shields.io/badge/System-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
 ![Visitors](https://komarev.com/ghpvc/?username=prince53454&color=00ff41&style=for-the-badge&label=VISITORS)
 ![Followers](https://img.shields.io/github/followers/prince53454?style=for-the-badge&color=00ff41&labelColor=000000&label=FOLLOWERS)
+
+> *"There is no spoon."*
 
 </div>
 EOF
