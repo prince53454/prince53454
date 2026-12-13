@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+
 <img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,10:001a00,30:003300,60:006600,100:00ff41&height=260&section=header&text=prince53454&fontSize=100&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=SYSTEM+ONLINE+%E2%80%94+WELCOME+TO+THE+MATRIX&descAlignY=68&descSize=24&descColor=00ff41" alt="header" />
@@ -7,6 +9,8 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=500&color=00FF41&center=true&vCenter=true&width=900&lines=%3E+BOOTING+MATRIX+SYSTEM...;%3E+LOADING+USER+PROFILE...;%3E+DECRYPTING+DATA+STREAMS...;%3E+Full-stack+developer+loaded;%3E+Building+NOVAMART+e-commerce;%3E+React+%7C+Express+%7C+MongoDB;%3E+There+is+no+spoon...;%3E+YOU+ARE+NOW+IN+THE+MATRIX)](https://github.com/prince53454)
 
 </div>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
 
 ```text
 ███╗   ███╗  █████╗  ████████╗  ██████╗  ██╗  ██╗
@@ -48,6 +52,8 @@
 └────────────────────────────────────────────────────────────────────────┘
 ```
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+
 ## 🟩 About me
 
 - 🔭 Currently building **NOVAMART** — a full-stack e-commerce store.
@@ -66,6 +72,8 @@
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00ff41)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41)
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+
 ## 🟩 GitHub stats
 
 <div align="center">
@@ -82,6 +90,8 @@
 
 </div>
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+
 ## 🟩 Featured project
 
 ### NOVAMART — E-commerce store
@@ -97,6 +107,8 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 ---
 
 <div align="center">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
 
 <img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
