@@ -1,22 +1,25 @@
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+<img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=prince53454&fontSize=70&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=Welcome%20to%20the%20Matrix&descAlignY=65&descSize=22" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=200&section=header&text=prince53454&fontSize=80&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=SYSTEM+ONLINE+%7C+WELCOME+TO+THE+MATRIX&descAlignY=68&descSize=20" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=800&color=00FF41&center=true&vCenter=true&width=720&lines=SYSTEM+ONLINE;Full-stack+developer;Building+NOVAMART+e-commerce;React+%7C+Express+%7C+MongoDB;There+is+no+spoon...)](https://github.com/prince53454)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=700&color=00FF41&center=true&vCenter=true&width=760&lines=INITIALIZING+MATRIX...;Full-stack+developer+loaded;Building+NOVAMART+e-commerce;React+%7C+Express+%7C+MongoDB;There+is+no+spoon...)](https://github.com/prince53454)
 
 </div>
 
 ```text
-╔══════════════════════════════════════════════════════════════╗
-║  prince53454@matrix:~$ whoami                                 ║
-║  > Full-stack developer                                       ║
-║  > Stack: JavaScript, React, Express, MongoDB, Tailwind       ║
-║  > Building: NOVAMART e-commerce store                        ║
-║  > Live: https://novamart-ui3n.onrender.com                   ║
-║  > Status: ONLINE                                             ║
-╚══════════════════════════════════════════════════════════════╝
+┌──────────────────────────────────────────────────────────────────┐
+│  prince53454@matrix:~$ cat /etc/matrix.conf                      │
+│                                                                  │
+│  > USER ............ prince53454                                 │
+│  > ROLE ............ Full-stack developer                        │
+│  > STACK ........... JavaScript, React, Express, MongoDB         │
+│  > PROJECT ......... NOVAMART (e-commerce)                       │
+│  > LIVE ............ https://novamart-ui3n.onrender.com          │
+│  > STATUS .......... ONLINE                                      │
+│  > MESSAGE ......... "There is no spoon."                        │
+└──────────────────────────────────────────────────────────────────┘
 ```
 
 ## 🟩 About me
@@ -69,7 +72,7 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 
 <div align="center">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+<img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
 ![Matrix](https://img.shields.io/badge/System-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
 ![Visitors](https://komarev.com/ghpvc/?username=prince53454&color=00ff41&style=for-the-badge&label=VISITORS)
