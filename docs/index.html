@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>prince53454 — The Matrix</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; background: #000; color: #00ff41; font-family: 'Courier New', monospace; overflow-x: hidden; }
+  canvas { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 0; }
+  .wrap { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 2.6rem; text-shadow: 0 0 12px #00ff41; letter-spacing: 2px; }
+  .sub { color: #00cc33; margin: 8px 0 24px; }
+  .panel { border: 1px solid #00ff41; padding: 16px; margin: 20px 0; background: rgba(0,20,0,0.6); box-shadow: 0 0 12px rgba(0,255,65,0.3); }
+  .panel h2 { font-size: 1.2rem; margin-bottom: 10px; text-shadow: 0 0 8px #00ff41; }
+  .row { margin: 6px 0; }
+  .label { color: #00cc33; }
+  a { color: #00ff41; text-decoration: none; }
+  a:hover { text-shadow: 0 0 8px #00ff41; }
+  .repo { border-left: 3px solid #00ff41; padding: 10px 14px; margin: 10px 0; background: rgba(0,15,0,0.5); }
+  .repo h3 { font-size: 1.1rem; }
+  .repo p { color: #00cc33; font-size: 0.9rem; margin: 4px 0; }
+  .repo .meta { font-size: 0.8rem; color: #009922; }
+  .cursor { display: inline-block; width: 10px; background: #00ff41; animation: blink 1s steps(2) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .boot { color: #00ff41; font-size: 0.9rem; line-height: 1.5; }
+  .boot span { color: #00cc33; }
+</style>
+</head>
+<body>
+<canvas id="rain"></canvas>
+<div class="wrap">
+  <h1 id="name">prince53454</h1>
+  <div class="sub" id="bio">Loading profile...</div>
+
+  <div class="panel">
+    <h2>> SYSTEM INFO</h2>
+    <div class="row"><span class="label">USER:</span> <span id="login">-</span></div>
+    <div class="row"><span class="label">NAME:</span> <span id="realname">-</span></div>
+    <div class="row"><span class="label">LOCATION:</span> <span id="location">-</span></div>
+    <div class="row"><span class="label">PORTFOLIO:</span> <a id="blog" href="#" target="_blank">-</a></div>
+    <div class="row"><span class="label">PUBLIC REPOS:</span> <span id="repos">-</span></div>
+    <div class="row"><span class="label">FOLLOWERS:</span> <span id="followers">-</span></div>
+  </div>
+
+  <div class="panel">
+    <h2>> BOOT LOG</h2>
+    <div class="boot" id="boot"></div>
+  </div>
+
+  <div class="panel">
+    <h2>> REPOSITORIES</h2>
+    <div id="repobox">Loading repositories...</div>
+  </div>
+
+  <div class="panel">
+    <h2>> CONTACT</h2>
+    <div class="row">GitHub: <a href="https://github.com/prince53454" target="_blank">github.com/prince53454</a></div>
+  </div>
+</div>
+
+<script>
+// Matrix rain
+const canvas = document.getElementById('rain');
+const ctx = canvas.getContext('2d');
+let w, h, cols, drops;
+const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789@#$%&*';
+function resize() {
+  w = canvas.width = window.innerWidth;
+  h = canvas.height = window.innerHeight;
+  cols = Math.floor(w / 16);
+  drops = Array(cols).fill(1);
+}
+resize();
+window.addEventListener('resize', resize);
+function draw() {
+  ctx.fillStyle = 'rgba(0,0,0,0.05)';
+  ctx.fillRect(0, 0, w, h);
+  ctx.fillStyle = '#00ff41';
+  ctx.font = '16px monospace';
+  for (let i = 0; i < drops.length; i++) {
+    const c = chars[Math.floor(Math.random() * chars.length)];
+    ctx.fillText(c, i * 16, drops[i] * 16);
+    if (drops[i] * 16 > h && Math.random() > 0.975) drops[i] = 0;
+    drops[i]++;
+  }
+}
+setInterval(draw, 40);
+
+// Fetch GitHub data
+const USER = 'prince53454';
+fetch('https://api.github.com/users/' + USER)
+  .then(r => r.json())
+  .then(d => {
+    document.getElementById('name').textContent = d.name || d.login;
+    document.getElementById('bio').innerHTML = (d.bio || '') + '<span class="cursor"></span>';
+    document.getElementById('login').textContent = d.login;
+    document.getElementById('realname').textContent = d.name || '-';
+    document.getElementById('location').textContent = d.location || '-';
+    const blog = document.getElementById('blog');
+    blog.textContent = d.blog || '-';
+    blog.href = d.blog || '#';
+    document.getElementById('repos').textContent = d.public_repos;
+    document.getElementById('followers').textContent = d.followers;
+  });
+
+fetch('https://api.github.com/users/' + USER + '/repos?per_page=30&sort=updated')
+  .then(r => r.json())
+  .then(list => {
+    const box = document.getElementById('repobox');
+    box.innerHTML = '';
+    list.forEach(r => {
+      const div = document.createElement('div');
+      div.className = 'repo';
+      div.innerHTML = '<h3><a href="' + r.html_url + '" target="_blank">' + r.name + '</a></h3>'
+        + '<p>' + (r.description || 'No description') + '</p>'
+        + '<div class="meta">Language: ' + (r.language || '-') + ' | Stars: ' + r.stargazers_count + '</div>';
+      box.appendChild(div);
+    });
+  });
+
+// Boot log typing
+const bootLines = [
+  '> BOOTING MATRIX SYSTEM...',
+  '> LOADING USER PROFILE...',
+  '> DECRYPTING DATA STREAMS...',
+  '> Full-stack developer loaded',
+  '> Building NOVAMART e-commerce',
+  '> React | Express | MongoDB',
+  '> There is no spoon...',
+  '> YOU ARE NOW IN THE MATRIX',
+];
+const boot = document.getElementById('boot');
+let li = 0, ci = 0, current = '';
+function typeBoot() {
+  if (li >= bootLines.length) return;
+  const line = bootLines[li];
+  if (ci < line.length) {
+    current += line[ci++];
+    boot.innerHTML = current.replace(/\n/g, '<br>') + '<span class="cursor"></span>';
+    setTimeout(typeBoot, 30);
+  } else {
+    current += '\n';
+    li++; ci = 0;
+    boot.innerHTML = current.replace(/\n/g, '<br>') + '<span class="cursor"></span>';
+    setTimeout(typeBoot, 400);
+  }
+}
+typeBoot();
+</script>
+</body>
+</html>
+EOF
+mkdir -p /tmp/profilerepo/docs && mv /tmp/profilerepo/docs/index.html /tmp/profilerepo/docs/index.html 2>/dev/null; ls /tmp/profilerepo/docs
