@@ -2,24 +2,35 @@
 
 <img src="https://raw.githubusercontent.com/coding418/matrix-code-rain/main/img/title-sequence.gif" alt="The Matrix title sequence" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=200&section=header&text=prince53454&fontSize=80&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=SYSTEM+ONLINE+%7C+WELCOME+TO+THE+MATRIX&descAlignY=68&descSize=20" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,15:001a00,40:003300,70:006600,100:00ff41&height=230&section=header&text=prince53454&fontSize=90&fontColor=00ff41&animation=fadeIn&fontAlignY=42&desc=SYSTEM+ONLINE+%E2%80%94+WELCOME+TO+THE+MATRIX&descAlignY=70&descSize=22&descColor=00ff41" alt="header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=700&color=00FF41&center=true&vCenter=true&width=760&lines=INITIALIZING+MATRIX...;Full-stack+developer+loaded;Building+NOVAMART+e-commerce;React+%7C+Express+%7C+MongoDB;There+is+no+spoon...)](https://github.com/prince53454)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=600&color=00FF41&center=true&vCenter=true&width=820&lines=%3E+INITIALIZING+MATRIX...;%3E+LOADING+USER+PROFILE...;%3E+Full-stack+developer+loaded;%3E+Building+NOVAMART+e-commerce;%3E+React+%7C+Express+%7C+MongoDB;%3E+There+is+no+spoon...)](https://github.com/prince53454)
 
 </div>
 
 ```text
-┌──────────────────────────────────────────────────────────────────┐
-│  prince53454@matrix:~$ cat /etc/matrix.conf                      │
-│                                                                  │
-│  > USER ............ prince53454                                 │
-│  > ROLE ............ Full-stack developer                        │
-│  > STACK ........... JavaScript, React, Express, MongoDB         │
-│  > PROJECT ......... NOVAMART (e-commerce)                       │
-│  > LIVE ............ https://novamart-ui3n.onrender.com          │
-│  > STATUS .......... ONLINE                                      │
-│  > MESSAGE ......... "There is no spoon."                        │
-└──────────────────────────────────────────────────────────────────┘
+███████╗██╗   ██╗███████╗████████╗███████╗███╗   ███╗
+██╔════╝╚██╗ ██╔╝██╔════╝╚══██╔══╝██╔════╝████╗ ████║
+█████╗   ╚████╔╝ ███████╗   ██║   █████╗  ██╔████╔██║
+██╔══╝    ╚██╔╝  ╚════██║   ██║   ██╔══╝  ██║╚██╔╝██║
+███████╗   ██║   ███████║   ██║   ███████╗██║ ╚═╝ ██║
+╚══════╝   ╚═╝   ╚══════╝   ╚═╝   ╚══════╝╚═╝     ╚═╝
+```
+
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│  prince53454@matrix:~$ cat /etc/matrix.conf                          │
+│                                                                      │
+│  > USER ............ prince53454                                     │
+│  > ROLE ............ Full-stack developer                            │
+│  > STACK ........... JavaScript, React, Express, MongoDB, Tailwind    │
+│  > PROJECT ......... NOVAMART (multi-category e-commerce)            │
+│  > LIVE ............ https://novamart-ui3n.onrender.com              │
+│  > REPO ............ https://github.com/prince53454/novamart         │
+│  > STATUS .......... ONLINE                                          │
+│  > MESSAGE ......... "There is no spoon."                            │
+│  > BOOT ............ OK                                              │
+└──────────────────────────────────────────────────────────────────────┘
 ```
 
 ## 🟩 About me
@@ -44,15 +55,15 @@
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=prince53454&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=00ff41&ring_color=00ff41)
+![Stats](https://github-readme-stats.vercel.app/api?username=prince53454&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=00ff41&ring_color=00ff41&include_all_commits=true&count_private=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prince53454&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prince53454&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41&langs_count=8)
 
 ![Streak](https://github-readme-streak-stats.herokuapp.com/?user=prince53454&theme=matrix&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=00ff41)
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=prince53454&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=7)
+![Trophy](https://github-profile-trophy.vercel.app/?username=prince53454&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=7)
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prince53454&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prince53454&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true&custom_title=CONTRIBUTION+MATRIX)
 
 </div>
 
@@ -76,6 +87,7 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 
 ![Matrix](https://img.shields.io/badge/System-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
 ![Visitors](https://komarev.com/ghpvc/?username=prince53454&color=00ff41&style=for-the-badge&label=VISITORS)
+![Followers](https://img.shields.io/github/followers/prince53454?style=for-the-badge&color=00ff41&labelColor=000000&label=FOLLOWERS)
 
 </div>
 EOF
