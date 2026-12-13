@@ -1,28 +1,32 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=200&section=header&text=prince53454&fontSize=60&fontColor=00ff41&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20the%20Matrix&descAlignY=58&descSize=20" alt="header" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Full-stack+developer;Building+NOVAMART+e-commerce;React+%7C+Express+%7C+MongoDB;Enter+the+Matrix...)](https://github.com/prince53454)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00ff41&height=180&section=header&text=prince53454&fontSize=70&fontColor=00ff41&animation=fadeIn&fontAlignY=40&desc=Welcome%20to%20the%20Matrix&descAlignY=65&descSize=22" alt="header" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=800&color=00FF41&center=true&vCenter=true&width=720&lines=SYSTEM+ONLINE;Full-stack+developer;Building+NOVAMART+e-commerce;React+%7C+Express+%7C+MongoDB;There+is+no+spoon...)](https://github.com/prince53454)
 
 </div>
 
 ```text
-███╗   ███╗ █████╗ ████████╗██████╗ ██╗██╗  ██╗
-████╗ ████║██╔══██╗╚══██╔══╝██╔══██╗██║╚██╗██╔╝
-██╔████╔██║███████║   ██║   ██████╔╝██║ ╚███╔╝ 
-██║╚██╔╝██║██╔══██║   ██║   ██╔══██╗██║ ██╔██╗ 
-██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║██║██╔╝ ██╗
-╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝╚═╝  ╚═╝
+╔══════════════════════════════════════════════════════════════╗
+║  prince53454@matrix:~$ whoami                                 ║
+║  > Full-stack developer                                       ║
+║  > Stack: JavaScript, React, Express, MongoDB, Tailwind       ║
+║  > Building: NOVAMART e-commerce store                        ║
+║  > Live: https://novamart-ui3n.onrender.com                   ║
+║  > Status: ONLINE                                             ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
-## 👤 About me
+## 🟩 About me
 
 - 🔭 Currently building **NOVAMART** — a full-stack e-commerce store.
 - 🌱 Learning more about React, Node.js, and cloud deploys.
 - 💻 Stack: JavaScript, React, Express, MongoDB, Tailwind CSS.
 - 🚀 Live project: https://novamart-ui3n.onrender.com
 
-## 🛠️ Tech stack
+## 🟩 Tech stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00ff41)
 ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=00ff41)
@@ -33,19 +37,23 @@
 ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00ff41)
 ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff41)
 
-## 📊 GitHub stats
+## 🟩 GitHub stats
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=prince53454&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=00ff41)
+![Stats](https://github-readme-stats.vercel.app/api?username=prince53454&show_icons=true&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=00ff41&ring_color=00ff41)
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=prince53454&layout=compact&theme=matrix&hide_border=true&bg_color=000000&title_color=00ff41&text_color=00ff41)
 
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=prince53454&theme=matrix&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41)
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=prince53454&theme=matrix&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=00ff41&dates=00ff41)
+
+![Trophy](https://github-profile-trophy.vercel.app/?username=prince53454&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=7)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=prince53454&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true)
 
 </div>
 
-## 🚀 Featured project
+## 🟩 Featured project
 
 ### NOVAMART — E-commerce store
 A multi-category store: React client, Express API, MongoDB, Razorpay payments, admin panel.
@@ -53,7 +61,7 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 - Repo: https://github.com/prince53454/novamart
 - Live: https://novamart-ui3n.onrender.com
 
-## 📫 Contact
+## 🟩 Contact
 
 - GitHub: https://github.com/prince53454
 
@@ -61,7 +69,10 @@ A multi-category store: React client, Express API, MongoDB, Razorpay payments, a
 
 <div align="center">
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Digital_rain_animation_small_letters_clear.gif" alt="Matrix digital rain" width="100%" />
+
 ![Matrix](https://img.shields.io/badge/System-ONLINE-00ff41?style=for-the-badge&labelColor=000000)
+![Visitors](https://komarev.com/ghpvc/?username=prince53454&color=00ff41&style=for-the-badge&label=VISITORS)
 
 </div>
 EOF
